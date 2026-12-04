@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Mairie de Richard-Toll — Démarches en ligne</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a9a3c">
+  <meta name="description" content="Effectuez vos démarches municipales en ligne : déposez, payez et suivez vos demandes.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
+  <script>
+    (function () { try {
+      var m = localStorage.getItem('mairie.theme.mode');
+      var s = m === 'sombre' || (m !== 'clair' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', s ? 'sombre' : 'clair');
+    } catch (e) { } })();
+  </script>
+</head>
+<body>
+  <app-root></app-root>
+  <noscript>Ce site nécessite JavaScript pour fonctionner. Merci de l’activer dans votre navigateur.</noscript>
+</body>
+</html>
