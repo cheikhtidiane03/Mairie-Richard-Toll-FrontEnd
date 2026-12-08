@@ -1,3 +1,6 @@
+import { isDevMode } from '@angular/core';
+import { URL_BACKEND } from './backend-url';
+
 /** Réglages du site. Les coordonnées ci-dessous sont des valeurs d'exemple : à remplacer par celles de la mairie. */
 export interface AppConfig {
   apiBase: string;
@@ -8,7 +11,8 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG: AppConfig = {
-  apiBase: '/api',
+  /** Développement : le proxy local (`npm start`). Production : le backend déployé, appelé directement (CORS). */
+  apiBase: isDevMode() ? '/api' : `${URL_BACKEND}/api`,
   commune: 'Richard-Toll',
   contact: {
     email: 'contact@mairie-richard-toll.example',
