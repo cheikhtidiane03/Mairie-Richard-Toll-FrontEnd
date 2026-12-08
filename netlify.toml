@@ -1,9 +1,9 @@
 # Configuration Netlify du frontend Angular (à placer à la RACINE du dépôt frontend, à côté de package.json).
-# Le dossier à publier (« publish ») est détecté par Netlify d'après angular.json ;
-# si ce n'est pas le cas, indiquez-le dans l'interface : dist/<nom-du-projet>/browser
+# Le fichier prime sur les réglages saisis dans l'interface de Netlify.
 
 [build]
   command = "npm run build"
+  publish = "dist/mairie-richard-toll-frontend/browser"
 
 [build.environment]
   NODE_VERSION = "22"
