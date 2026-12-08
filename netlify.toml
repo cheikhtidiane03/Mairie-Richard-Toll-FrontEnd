@@ -1,0 +1,21 @@
+# Configuration Netlify du frontend Angular (à placer à la RACINE du dépôt frontend, à côté de package.json).
+# Le dossier à publier (« publish ») est détecté par Netlify d'après angular.json ;
+# si ce n'est pas le cas, indiquez-le dans l'interface : dist/<nom-du-projet>/browser
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Angular gère lui-même les pages (/espace, /admin...) : toute adresse renvoie vers index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
