@@ -17,7 +17,7 @@ interface Indicateur { icone: string; valeur: string; libelle: string; teinte: s
   imports: [RouterLink, MatIconModule, GraphiqueComponent],
   template: `
     <div class="container page">
-      <h1>Bonjour {{ auth.user()?.prenom }} ! 👋</h1>
+      <h1>Bonjour {{ auth.user()?.prenom }} ! </h1>
       <p class="muted sous">Votre espace de traitement des demandes</p>
       <div class="actions">
         <a class="btn btn-primary" routerLink="/agent/demandes" [queryParams]="{ affectation: 'MOI' }"><mat-icon>assignment_ind</mat-icon> Mes demandes</a>

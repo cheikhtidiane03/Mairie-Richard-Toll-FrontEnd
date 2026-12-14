@@ -18,7 +18,7 @@ interface Indicateur { icone: string; valeur: string; libelle: string; teinte: s
   imports: [RouterLink, ReactiveFormsModule, MatIconModule],
   template: `
     <div class="container page">
-      <h1>Bonjour {{ auth.user()?.prenom }} ! 👋</h1>
+      <h1>Bonjour {{ auth.user()?.prenom }} ! </h1>
       <p class="muted sous">Guichet : accueil des citoyens et encaissements en espèces</p>
 
       <div class="actions">

@@ -21,7 +21,7 @@ import { COULEURS_GRAPHIQUE, LIBELLES_STATUT, LISTE_STATUTS } from '../../shared
   imports: [RouterLink, DatePipe, MatIconModule, FcfaPipe, StatutBadgeComponent, GraphiqueComponent],
   template: `
     <div class="container page">
-      <h1>Bonjour {{ auth.user()?.prenom }} ! 👋</h1>
+      <h1>Bonjour {{ auth.user()?.prenom }} ! </h1>
       <p class="muted sous">Votre tableau de bord personnel des démarches municipales</p>
 
       <div class="actions">
